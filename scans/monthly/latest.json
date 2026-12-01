@@ -1,525 +1,159 @@
 {
-  "period": "2026-11",
-  "start_date": "20261101",
-  "end_date": "20261130",
+  "period": "2026-12",
+  "start_date": "20261201",
+  "end_date": "20261231",
   "scan_dates": [
-    "20261102",
-    "20261103",
-    "20261104",
-    "20261105",
-    "20261106",
-    "20261109",
-    "20261110",
-    "20261111",
-    "20261112",
-    "20261113",
-    "20261116",
-    "20261117",
-    "20261118",
-    "20261119",
-    "20261120",
-    "20261123",
-    "20261124",
-    "20261125",
-    "20261126",
-    "20261127",
-    "20261130"
+    "20261201"
   ],
-  "scan_count": 21,
-  "generated_at": "2026-11-30T15:22:06+00:00",
+  "scan_count": 1,
+  "generated_at": "2026-12-01T15:22:13+00:00",
   "new_breakouts": [
     {
-      "code": "003490",
-      "name": "대한항공",
-      "market": "KOSPI",
-      "breakout_date": "20261110",
+      "code": "089890",
+      "name": "코세스",
+      "market": "KOSDAQ",
+      "breakout_date": "20261201",
       "scan_score": 74.0,
-      "turnover_eok": 2775.89,
-      "breakout_volume_ratio": 328.804091310768
-    },
-    {
-      "code": "263860",
-      "name": "지니언스",
-      "market": "KOSDAQ",
-      "breakout_date": "20261130",
-      "scan_score": 62.0,
-      "turnover_eok": 2405.15,
-      "breakout_volume_ratio": 310.144502763498
-    },
-    {
-      "code": "356680",
-      "name": "엑스게이트",
-      "market": "KOSDAQ",
-      "breakout_date": "20261130",
-      "scan_score": 65.0,
-      "turnover_eok": 2155.73,
-      "breakout_volume_ratio": 447.552246266265
-    },
-    {
-      "code": "053800",
-      "name": "안랩",
-      "market": "KOSDAQ",
-      "breakout_date": "20261125",
-      "scan_score": 55.0,
-      "turnover_eok": 1522.17,
-      "breakout_volume_ratio": 500.754969758538
-    },
-    {
-      "code": "028050",
-      "name": "삼성E&A",
-      "market": "KOSPI",
-      "breakout_date": "20261113",
-      "scan_score": 62.0,
-      "turnover_eok": 1376.18,
-      "breakout_volume_ratio": 130.032167824274
-    },
-    {
-      "code": "068270",
-      "name": "셀트리온",
-      "market": "KOSPI",
-      "breakout_date": "20261127",
-      "scan_score": 55.0,
-      "turnover_eok": 1347.68,
-      "breakout_volume_ratio": 123.483875378037
-    },
-    {
-      "code": "042510",
-      "name": "라온시큐어",
-      "market": "KOSDAQ",
-      "breakout_date": "20261127",
-      "scan_score": 63.0,
-      "turnover_eok": 916.32,
-      "breakout_volume_ratio": 157.586278262283
-    },
-    {
-      "code": "086790",
-      "name": "하나금융지주",
-      "market": "KOSPI",
-      "breakout_date": "20261113",
-      "scan_score": 60.0,
-      "turnover_eok": 799.01,
-      "breakout_volume_ratio": 92.5783133221164
-    },
-    {
-      "code": "180640",
-      "name": "한진칼",
-      "market": "KOSPI",
-      "breakout_date": "20261127",
-      "scan_score": 58.0,
-      "turnover_eok": 798.9,
-      "breakout_volume_ratio": 85.6506905756662
-    },
-    {
-      "code": "261780",
-      "name": "아리바이오랩",
-      "market": "KOSDAQ",
-      "breakout_date": "20261118",
-      "scan_score": 61.0,
-      "turnover_eok": 722.25,
-      "breakout_volume_ratio": 848.853713532926
-    },
-    {
-      "code": "316140",
-      "name": "우리금융지주",
-      "market": "KOSPI",
-      "breakout_date": "20261116",
-      "scan_score": 60.0,
-      "turnover_eok": 668.27,
-      "breakout_volume_ratio": 69.0059755851915
-    },
-    {
-      "code": "018260",
-      "name": "삼성에스디에스",
-      "market": "KOSPI",
-      "breakout_date": "20261110",
-      "scan_score": 60.0,
-      "turnover_eok": 626.06,
-      "breakout_volume_ratio": 205.991558596136
-    },
-    {
-      "code": "003230",
-      "name": "삼양식품",
-      "market": "KOSPI",
-      "breakout_date": "20261130",
-      "scan_score": 61.0,
-      "turnover_eok": 621.74,
-      "breakout_volume_ratio": 113.397424871437
-    },
-    {
-      "code": "356860",
-      "name": "티엘비",
-      "market": "KOSDAQ",
-      "breakout_date": "20261119",
-      "scan_score": 67.0,
-      "turnover_eok": 527.61,
-      "breakout_volume_ratio": 175.072783643602
-    },
-    {
-      "code": "192820",
-      "name": "코스맥스",
-      "market": "KOSPI",
-      "breakout_date": "20261125",
-      "scan_score": 68.0,
-      "turnover_eok": 505.8,
-      "breakout_volume_ratio": 189.45689276582
-    },
-    {
-      "code": "181710",
-      "name": "NHN",
-      "market": "KOSPI",
-      "breakout_date": "20261109",
-      "scan_score": 64.0,
-      "turnover_eok": 501.67,
-      "breakout_volume_ratio": 316.578496869405
-    },
-    {
-      "code": "138040",
-      "name": "메리츠금융지주",
-      "market": "KOSPI",
-      "breakout_date": "20261105",
-      "scan_score": 65.0,
-      "turnover_eok": 497.39,
-      "breakout_volume_ratio": 164.929399399829
-    },
-    {
-      "code": "000500",
-      "name": "가온전선",
-      "market": "KOSPI",
-      "breakout_date": "20261130",
-      "scan_score": 65.0,
-      "turnover_eok": 493.48,
-      "breakout_volume_ratio": 122.025147435184
-    },
-    {
-      "code": "456010",
-      "name": "아이씨티케이",
-      "market": "KOSDAQ",
-      "breakout_date": "20261130",
-      "scan_score": 60.0,
-      "turnover_eok": 326.53,
-      "breakout_volume_ratio": 195.736265566118
-    },
-    {
-      "code": "290550",
-      "name": "디케이티",
-      "market": "KOSDAQ",
-      "breakout_date": "20261127",
-      "scan_score": 69.0,
-      "turnover_eok": 303.49,
-      "breakout_volume_ratio": 174.447496410685
-    },
-    {
-      "code": "281820",
-      "name": "케이씨텍",
-      "market": "KOSPI",
-      "breakout_date": "20261119",
-      "scan_score": 61.0,
-      "turnover_eok": 299.24,
-      "breakout_volume_ratio": 145.38583363719
-    },
-    {
-      "code": "001210",
-      "name": "금호전기",
-      "market": "KOSPI",
-      "breakout_date": "20261113",
-      "scan_score": 62.0,
-      "turnover_eok": 292.44,
-      "breakout_volume_ratio": 249.674469090722
+      "turnover_eok": 510.54,
+      "breakout_volume_ratio": 327.195018261115
     },
     {
       "code": "161890",
       "name": "한국콜마",
       "market": "KOSPI",
-      "breakout_date": "20261117",
-      "scan_score": 59.0,
-      "turnover_eok": 281.07,
-      "breakout_volume_ratio": 76.6341367410817
+      "breakout_date": "20261201",
+      "scan_score": 67.0,
+      "turnover_eok": 368.45,
+      "breakout_volume_ratio": 119.990327251333
     },
     {
-      "code": "090430",
-      "name": "아모레퍼시픽",
+      "code": "396300",
+      "name": "HT로보틱스",
+      "market": "KOSDAQ",
+      "breakout_date": "20261201",
+      "scan_score": 61.0,
+      "turnover_eok": 243.84,
+      "breakout_volume_ratio": 61.4737386457022
+    },
+    {
+      "code": "138040",
+      "name": "메리츠금융지주",
       "market": "KOSPI",
-      "breakout_date": "20261125",
-      "scan_score": 65.0,
-      "turnover_eok": 280.27,
-      "breakout_volume_ratio": 259.767524362144
+      "breakout_date": "20261201",
+      "scan_score": 61.0,
+      "turnover_eok": 197.89,
+      "breakout_volume_ratio": 68.5272468022608
     },
     {
-      "code": "241710",
-      "name": "코스메카코리아",
-      "market": "KOSDAQ",
-      "breakout_date": "20261117",
-      "scan_score": 65.0,
-      "turnover_eok": 262.51,
-      "breakout_volume_ratio": 68.4859728506787
-    },
-    {
-      "code": "041830",
-      "name": "인바디",
-      "market": "KOSDAQ",
-      "breakout_date": "20261105",
-      "scan_score": 72.0,
-      "turnover_eok": 259.75,
-      "breakout_volume_ratio": 706.389611307108
-    },
-    {
-      "code": "150900",
-      "name": "파수AI",
-      "market": "KOSDAQ",
-      "breakout_date": "20261125",
-      "scan_score": 57.0,
-      "turnover_eok": 250.33,
-      "breakout_volume_ratio": 716.967993503478
-    },
-    {
-      "code": "340450",
-      "name": "지씨지놈",
-      "market": "KOSDAQ",
-      "breakout_date": "20261127",
-      "scan_score": 62.0,
-      "turnover_eok": 229.37,
-      "breakout_volume_ratio": 339.461590881293
-    },
-    {
-      "code": "086450",
-      "name": "동국제약",
-      "market": "KOSDAQ",
-      "breakout_date": "20261119",
-      "scan_score": 69.0,
-      "turnover_eok": 223.66,
-      "breakout_volume_ratio": 161.600589700605
-    },
-    {
-      "code": "036710",
-      "name": "심텍홀딩스",
-      "market": "KOSDAQ",
-      "breakout_date": "20261124",
-      "scan_score": 74.0,
-      "turnover_eok": 216.3,
-      "breakout_volume_ratio": 357.490822523788
-    },
-    {
-      "code": "089590",
-      "name": "제주항공",
+      "code": "011200",
+      "name": "HMM",
       "market": "KOSPI",
-      "breakout_date": "20261119",
-      "scan_score": 64.0,
-      "turnover_eok": 199.28,
-      "breakout_volume_ratio": 1214.20568125148
-    },
-    {
-      "code": "105740",
-      "name": "디케이락",
-      "market": "KOSDAQ",
-      "breakout_date": "20261111",
-      "scan_score": 65.0,
-      "turnover_eok": 174.31,
-      "breakout_volume_ratio": 216.669236363114
-    },
-    {
-      "code": "159010",
-      "name": "아스플로",
-      "market": "KOSDAQ",
-      "breakout_date": "20261112",
-      "scan_score": 55.0,
-      "turnover_eok": 113.68,
-      "breakout_volume_ratio": 191.244300918551
-    },
-    {
-      "code": "439090",
-      "name": "마녀공장",
-      "market": "KOSDAQ",
-      "breakout_date": "20261119",
-      "scan_score": 62.0,
-      "turnover_eok": 110.26,
-      "breakout_volume_ratio": 387.611795468254
-    },
-    {
-      "code": "251970",
-      "name": "펌텍코리아",
-      "market": "KOSDAQ",
-      "breakout_date": "20261111",
-      "scan_score": 60.0,
-      "turnover_eok": 105.84,
-      "breakout_volume_ratio": 111.442422187898
-    },
-    {
-      "code": "003350",
-      "name": "한국화장품제조",
-      "market": "KOSPI",
-      "breakout_date": "20261126",
-      "scan_score": 65.0,
-      "turnover_eok": 105.29,
-      "breakout_volume_ratio": 104.253725399049
-    },
-    {
-      "code": "204620",
-      "name": "글로벌텍스프리",
-      "market": "KOSDAQ",
-      "breakout_date": "20261126",
-      "scan_score": 65.0,
-      "turnover_eok": 73.62,
-      "breakout_volume_ratio": 409.46231359357
-    },
-    {
-      "code": "141000",
-      "name": "비아트론",
-      "market": "KOSDAQ",
-      "breakout_date": "20261112",
-      "scan_score": 59.0,
-      "turnover_eok": 71.87,
-      "breakout_volume_ratio": 348.244762489672
-    },
-    {
-      "code": "089860",
-      "name": "롯데렌탈",
-      "market": "KOSPI",
-      "breakout_date": "20261106",
-      "scan_score": 63.0,
-      "turnover_eok": 68.88,
-      "breakout_volume_ratio": 2148.88679844762
-    },
-    {
-      "code": "067920",
-      "name": "이글루",
-      "market": "KOSDAQ",
-      "breakout_date": "20261127",
-      "scan_score": 63.0,
-      "turnover_eok": 55.61,
-      "breakout_volume_ratio": 262.802327160432
-    },
-    {
-      "code": "219130",
-      "name": "타이거일렉",
-      "market": "KOSDAQ",
-      "breakout_date": "20261111",
+      "breakout_date": "20261201",
       "scan_score": 56.0,
-      "turnover_eok": 54.97,
-      "breakout_volume_ratio": 137.352699136637
+      "turnover_eok": 179.26,
+      "breakout_volume_ratio": 58.1183607865646
     },
     {
-      "code": "069510",
-      "name": "에스텍",
-      "market": "KOSDAQ",
-      "breakout_date": "20261126",
-      "scan_score": 56.0,
-      "turnover_eok": 7.54,
-      "breakout_volume_ratio": 35.639129293566
+      "code": "008930",
+      "name": "한미사이언스",
+      "market": "KOSPI",
+      "breakout_date": "20261201",
+      "scan_score": 65.0,
+      "turnover_eok": 121.48,
+      "breakout_volume_ratio": 81.7356560951686
     }
   ],
-  "persistent_near": [
-    {
-      "code": "003490",
-      "name": "대한항공",
-      "days": 5,
-      "scan_score": 60.0,
-      "pivot_dist": -5.61456752655539
-    },
-    {
-      "code": "033780",
-      "name": "KT&G",
-      "days": 5,
-      "scan_score": 46.0,
-      "pivot_dist": -6.5345474022496
-    },
-    {
-      "code": "090430",
-      "name": "아모레퍼시픽",
-      "days": 4,
-      "scan_score": 60.0,
-      "pivot_dist": -9.62041884816754
-    }
-  ],
+  "persistent_near": [],
   "top_movers": [
     {
-      "code": "208640",
-      "name": "썸에이지",
-      "period_return_pct": 299.84,
-      "last_close": 2475.0
+      "code": "000020",
+      "name": "동화약품",
+      "period_return_pct": 0.0,
+      "last_close": 5060.0
     },
     {
-      "code": "180640",
-      "name": "한진칼",
-      "period_return_pct": 102.58,
-      "last_close": 274500.0
+      "code": "000050",
+      "name": "경방",
+      "period_return_pct": 0.0,
+      "last_close": 7820.0
     },
     {
-      "code": "036710",
-      "name": "심텍홀딩스",
-      "period_return_pct": 91.68,
-      "last_close": 6910.0
+      "code": "000070",
+      "name": "삼양홀딩스",
+      "period_return_pct": 0.0,
+      "last_close": 53100.0
     },
     {
-      "code": "191410",
-      "name": "육일씨엔에쓰",
-      "period_return_pct": 81.13,
-      "last_close": 2880.0
+      "code": "000080",
+      "name": "하이트진로",
+      "period_return_pct": 0.0,
+      "last_close": 15960.0
     },
     {
-      "code": "069510",
-      "name": "에스텍",
-      "period_return_pct": 80.08,
-      "last_close": 25950.0
+      "code": "000100",
+      "name": "유한양행",
+      "period_return_pct": 0.0,
+      "last_close": 81400.0
     },
     {
-      "code": "150900",
-      "name": "파수AI",
-      "period_return_pct": 79.78,
-      "last_close": 8000.0
+      "code": "000120",
+      "name": "CJ대한통운",
+      "period_return_pct": 0.0,
+      "last_close": 68500.0
     },
     {
-      "code": "335870",
-      "name": "윙스풋",
-      "period_return_pct": 77.61,
-      "last_close": 4840.0
+      "code": "000140",
+      "name": "하이트진로홀딩스",
+      "period_return_pct": 0.0,
+      "last_close": 7610.0
     },
     {
-      "code": "073490",
-      "name": "LIG아큐버",
-      "period_return_pct": 75.93,
-      "last_close": 47500.0
+      "code": "000150",
+      "name": "두산",
+      "period_return_pct": 0.0,
+      "last_close": 635000.0
     },
     {
-      "code": "263860",
-      "name": "지니언스",
-      "period_return_pct": 74.04,
-      "last_close": 47600.0
+      "code": "000180",
+      "name": "성창기업지주",
+      "period_return_pct": 0.0,
+      "last_close": 5930.0
     },
     {
-      "code": "475400",
-      "name": "씨메스로보틱스",
-      "period_return_pct": 72.99,
-      "last_close": 24150.0
+      "code": "000210",
+      "name": "DL",
+      "period_return_pct": 0.0,
+      "last_close": 39600.0
     },
     {
-      "code": "043710",
-      "name": "코스리거글로벌",
-      "period_return_pct": 67.37,
-      "last_close": 4770.0
+      "code": "000220",
+      "name": "유유제약",
+      "period_return_pct": 0.0,
+      "last_close": 3760.0
     },
     {
-      "code": "104620",
-      "name": "노랑풍선",
-      "period_return_pct": 65.04,
-      "last_close": 4390.0
+      "code": "000230",
+      "name": "일동홀딩스",
+      "period_return_pct": 0.0,
+      "last_close": 5100.0
     },
     {
-      "code": "437730",
-      "name": "삼현",
-      "period_return_pct": 63.23,
-      "last_close": 68800.0
+      "code": "000240",
+      "name": "한국앤컴퍼니",
+      "period_return_pct": 0.0,
+      "last_close": 19200.0
     },
     {
-      "code": "282720",
-      "name": "금양그린파워",
-      "period_return_pct": 62.65,
-      "last_close": 11060.0
+      "code": "000250",
+      "name": "삼천당제약",
+      "period_return_pct": 0.0,
+      "last_close": 189900.0
     },
     {
-      "code": "250930",
-      "name": "예선테크",
-      "period_return_pct": 62.42,
-      "last_close": 1543.0
+      "code": "000270",
+      "name": "기아",
+      "period_return_pct": 0.0,
+      "last_close": 98200.0
     }
   ]
 }
