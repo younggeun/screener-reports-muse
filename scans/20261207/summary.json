@@ -1,0 +1,20 @@
+{
+  "run_id": "market-v3-20261207",
+  "session_date": "20261207",
+  "status": "complete",
+  "total_stocks": 2450,
+  "processed_stocks": 2450,
+  "matched_stocks": 15,
+  "failed_stocks": 156,
+  "started_at_kst": "2026-12-07T17:43:45+09:00",
+  "completed_at_kst": "2026-12-07T23:58:13+09:00",
+  "signal_distribution": {
+    "관망": 343,
+    "돌파완료": 14,
+    "돌파임박": 1,
+    "수축중": 40,
+    "없음": 1896
+  },
+  "columns": 41,
+  "note": "history_json (daily OHLCV candles) excluded from CSV due to size; available in the screener app"
+}
