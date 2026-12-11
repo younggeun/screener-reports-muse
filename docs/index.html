@@ -80,6 +80,7 @@ tbody tr:last-child td { border-bottom: none; }
 .name-cell span { font-size: 11px; color: var(--dim); }
 .sig { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 11px; font-weight: 800; }
 .sig-돌파완료 { background: var(--risk); color: #fff; }
+.sig-단기돌파 { background: var(--cool); color: #fff; }
 .sig-돌파임박 { background: var(--signal-near); color: #fff; }
 .sig-수축중 { background: var(--accent-soft); color: var(--accent); }
 .sig-관망 { background: var(--surface-2); color: var(--dim); }
@@ -225,9 +226,11 @@ td.ft-drill.sel { background: var(--accent-soft); }
 .fwdlog-detail b { color: var(--text); }
 .sig-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 800; }
 .sig-돌파완료 { background: #fde8e8; color: #c0392b; }
+.sig-단기돌파 { background: #e3eefc; color: #2168b5; }
 .sig-돌파임박 { background: #fff3d6; color: #b7791f; }
 @media (prefers-color-scheme: dark) {
   .sig-돌파완료 { background: #4a2020; color: #ff9a8a; }
+  .sig-단기돌파 { background: #16283d; color: #8ab8f5; }
   .sig-돌파임박 { background: #4a3a15; color: #ffd97a; }
 }
 </style>
@@ -255,6 +258,7 @@ td.ft-drill.sel { background: var(--accent-soft); }
       <div class="f"><span>신호</span>
         <select id="f-signal">
           <option value="">전체</option><option value="돌파완료">돌파완료</option>
+          <option value="단기돌파">단기돌파</option>
           <option value="돌파임박">돌파임박</option><option value="수축중">수축중</option>
           <option value="관망">관망</option>
         </select>
@@ -482,6 +486,17 @@ function grade(s) { s = +s || 0; return s >= 90 ? "s" : s >= 80 ? "a" : s >= 65 
 function fmt(n, d=1) { if (n === "" || n == null || isNaN(+n)) return "-"; return (+n).toLocaleString("ko-KR", {maximumFractionDigits: d}); }
 function sigClass(s) { return "sig-" + s.replace(/ /g, ""); }
 
+// 단기돌파 (규칙 A): 당일 신규 돌파 + 돌파 거래량 150% 이상 + SEPA 4점 미만 + 유동성 하한.
+// 저장된 신호는 그대로 두고(재돌파 목록 등 기존 섹션 유지), 일간 탭 표시용 신호만 바꾼다.
+function isShortBreakout(o) {
+  if (!o.breakout_date || o.breakout_date !== o.session_date) return false;
+  if (o.breakout_volume_ratio === "" || +o.breakout_volume_ratio < 150) return false;
+  if (o.sepa_score === "" || +o.sepa_score >= 4) return false;
+  const floor = o.market === "KOSPI" ? 100 : 30;
+  if (o.average_turnover_20d_eok === "" || +o.average_turnover_20d_eok < floor) return false;
+  return true;
+}
+
 async function load(date) {
   $("loading").style.display = ""; $("tbl").style.display = "none"; $("dist").innerHTML = "";
   const text = await (await fetch(`${BASE}/scans/${date}/results.csv`)).text();
@@ -489,11 +504,13 @@ async function load(date) {
     const o = {};
     COLS.forEach((c, i) => o[c] = NUM.has(c) ? (r[i] === "" ? "" : +r[i]) : (r[i] ?? ""));
     o.pivot_dist_abs = o.pivot_dist === "" ? 9999 : Math.abs(o.pivot_dist);
+    o.signal_orig = o.signal;
+    if (isShortBreakout(o)) o.signal = "단기돌파";
     return o;
   });
   const dist = {};
   all.forEach(o => dist[o.signal] = (dist[o.signal] || 0) + 1);
-  const order = ["돌파완료", "돌파임박", "수축중", "관망", "없음", "데이터 부족"];
+  const order = ["돌파완료", "단기돌파", "돌파임박", "수축중", "관망", "없음", "데이터 부족"];
   $("dist").innerHTML = order.filter(s => dist[s]).map(s =>
     `<button class="dist-chip${curSignal === s ? " active" : ""}" data-s="${s}"><span class="sig ${sigClass(s)}">${s}</span><b>${dist[s].toLocaleString()}</b></button>`
   ).join("");
@@ -569,7 +586,7 @@ function render() {
 
 function rebreakList(minD, maxD, exclusiveMax) {
   return all
-    .filter(o => o.signal === "수축중" && o.ep_date !== "" && o.ep_date != null &&
+    .filter(o => o.signal_orig === "수축중" && o.ep_date !== "" && o.ep_date != null &&
       o.pivot_dist !== "" && o.pivot_dist != null &&
       +o.pivot_dist >= minD && (exclusiveMax ? +o.pivot_dist < maxD : +o.pivot_dist <= maxD))
     .sort((a, b) => {
@@ -638,7 +655,8 @@ function volGrade(r) {
 }
 function whyBullets(o) {
   const b = [];
-  if (o.signal === "돌파완료") b.push(`<b>돌파완료</b> — 피벗 ${fmt(o.breakout_pivot, 0)}원을 종가로 돌파 확정 (거래량 ${volGrade(o.breakout_volume_ratio)}${o.breakout_volume_ratio !== "" ? ` ${fmt(o.breakout_volume_ratio, 0)}%` : ""})`);
+  if (o.signal === "단기돌파") b.push(`<b>단기돌파</b> — 당일 피벗 ${fmt(o.breakout_pivot, 0)}원 신규 돌파 (거래량 ${volGrade(o.breakout_volume_ratio)}${o.breakout_volume_ratio !== "" ? ` ${fmt(o.breakout_volume_ratio, 0)}%` : ""}), SEPA ${o.sepa_score}점으로 장기 추세 미충족`);
+  else if (o.signal === "돌파완료") b.push(`<b>돌파완료</b> — 피벗 ${fmt(o.breakout_pivot, 0)}원을 종가로 돌파 확정 (거래량 ${volGrade(o.breakout_volume_ratio)}${o.breakout_volume_ratio !== "" ? ` ${fmt(o.breakout_volume_ratio, 0)}%` : ""})`);
   else if (o.signal === "돌파임박") b.push(`<b>돌파임박</b> — Stage ${o.vcp_stage} 수축 구조, 피벗 대비 ${fmt(o.pivot_dist)}% 위치`);
   else if (o.signal === "수축중") b.push(`<b>수축중</b> — Stage ${o.vcp_stage}, 변동성 수축 진행 중`);
   else if (o.signal === "관망") b.push(`관망 — 현재 진입 신호 없음`);
@@ -688,7 +706,7 @@ function openDetail(code, src) {
     <div class="d-row"><span>당일 거래량비 (50일 평균)</span><b>${o.latest_volume_ratio === "" ? "-" : fmt(o.latest_volume_ratio, 0) + "%"}</b></div>
     <div class="d-row"><span>거래대금</span><b>${fmt(o.turnover_eok)}억</b></div>
     <div class="d-row"><span>20일 평균 거래대금</span><b>${o.average_turnover_20d_eok === "" ? "-" : fmt(o.average_turnover_20d_eok) + "억"}</b></div>`;
-  if (o.signal === "돌파완료" && o.breakout_date) h += `<p class="d-sec">돌파 정보</p>
+  if ((o.signal === "돌파완료" || o.signal === "단기돌파") && o.breakout_date) h += `<p class="d-sec">돌파 정보</p>
     <div class="d-row"><span>돌파일</span><b>${o.breakout_date}</b></div>
     <div class="d-row"><span>돌파 피벗 → 종가</span><b>${fmt(o.breakout_pivot, 0)} → ${fmt(o.breakout_close, 0)}원</b></div>
     <div class="d-row"><span>돌파 거래량</span><b>${o.breakout_volume_ratio === "" ? "-" : fmt(o.breakout_volume_ratio, 0) + "%"} · ${volGrade(o.breakout_volume_ratio)}</b></div>`;
@@ -702,7 +720,8 @@ function openGuide() {
     <div class="meta">이 숫자들이 무슨 뜻인지</div></div>
     <button class="modal-x" onclick="closeDetail()">닫기</button></div>
   <p class="g-sec">신호</p>
-  <div class="g-def"><b>🔴 돌파완료</b><p>종가가 피벗을 0.5% 넘겨 돌파 확정 + SEPA 4점 이상. 거래대금 게이트(50일 평균의 1.5배)까지 통과한 것만 분류돼요.</p></div>
+  <div class="g-def"><b>🔴 돌파완료</b><p>종가가 피벗을 0.5% 넘겨 돌파 확정 + SEPA 4점 이상 + 유동성 하한(20일 평균 거래대금 코스피 100억·코스닥 30억) 통과. 돌파 당일 거래량은 50일 평균 대비 150% 이상이면 STRONG으로 표시돼요.</p></div>
+  <div class="g-def"><b>🔵 단기돌파</b><p>당일 새로 피벗을 돌파했고 돌파 거래량이 50일 평균의 150% 이상이지만, SEPA 장기 추세 점수가 4점 미만이라 돌파완료에 못 들어간 종목. 단기 추세로 뛴 자리예요.</p></div>
   <div class="g-def"><b>🟡 돌파임박</b><p>VCP Stage 3 + SEPA 4점 이상 + 종가가 피벗 아래 −7%~0%. "곧 뚫을 것 같은 자리"라는 뜻이에요.</p></div>
   <div class="g-def"><b>수축중</b><p>VCP Stage 2 + SEPA 3점 이상. 수축이 진행 중이라는 뜻이에요.</p></div>
   <div class="g-def"><b>관망</b><p>위 조건 어디에도 해당하지 않을 때. 추세는 좋아도 수축이 부족하거나, 추세 자체가 약한 상태일 수 있어요.</p></div>
