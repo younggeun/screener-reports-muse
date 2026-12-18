@@ -6,11 +6,21 @@
     "20261214",
     "20261215",
     "20261216",
-    "20261217"
+    "20261217",
+    "20261218"
   ],
-  "scan_count": 4,
-  "generated_at": "2026-12-17T15:22:10+00:00",
+  "scan_count": 5,
+  "generated_at": "2026-12-18T15:21:51+00:00",
   "new_breakouts": [
+    {
+      "code": "028050",
+      "name": "삼성E&A",
+      "market": "KOSPI",
+      "breakout_date": "20261218",
+      "scan_score": 67.0,
+      "turnover_eok": 2200.79,
+      "breakout_volume_ratio": 116.408951047493
+    },
     {
       "code": "003490",
       "name": "대한항공",
@@ -26,8 +36,8 @@
       "market": "KOSDAQ",
       "breakout_date": "20261217",
       "scan_score": 49.0,
-      "turnover_eok": 1638.35,
-      "breakout_volume_ratio": 1755.62263872803
+      "turnover_eok": 1425.31,
+      "breakout_volume_ratio": 1755.70626445157
     },
     {
       "code": "437730",
@@ -43,18 +53,9 @@
       "name": "라온시큐어",
       "market": "KOSDAQ",
       "breakout_date": "20261217",
-      "scan_score": 65.0,
-      "turnover_eok": 683.53,
-      "breakout_volume_ratio": 78.1858517827287
-    },
-    {
-      "code": "059090",
-      "name": "미코",
-      "market": "KOSDAQ",
-      "breakout_date": "20261217",
-      "scan_score": 67.0,
-      "turnover_eok": 665.05,
-      "breakout_volume_ratio": 631.837476780372
+      "scan_score": 70.0,
+      "turnover_eok": 670.27,
+      "breakout_volume_ratio": 81.2818418330703
     },
     {
       "code": "036540",
@@ -73,6 +74,24 @@
       "scan_score": 65.0,
       "turnover_eok": 298.94,
       "breakout_volume_ratio": 91.595105746621
+    },
+    {
+      "code": "059090",
+      "name": "미코",
+      "market": "KOSDAQ",
+      "breakout_date": "20261217",
+      "scan_score": 55.0,
+      "turnover_eok": 217.42,
+      "breakout_volume_ratio": 642.053746115303
+    },
+    {
+      "code": "008930",
+      "name": "한미사이언스",
+      "market": "KOSPI",
+      "breakout_date": "20261217",
+      "scan_score": 70.0,
+      "turnover_eok": 212.23,
+      "breakout_volume_ratio": 72.1635039226791
     },
     {
       "code": "150900",
@@ -106,18 +125,9 @@
       "name": "비아트론",
       "market": "KOSDAQ",
       "breakout_date": "20261216",
-      "scan_score": 61.0,
-      "turnover_eok": 128.94,
+      "scan_score": 51.0,
+      "turnover_eok": 89.19,
       "breakout_volume_ratio": 52.3564670873469
-    },
-    {
-      "code": "008930",
-      "name": "한미사이언스",
-      "market": "KOSPI",
-      "breakout_date": "20261217",
-      "scan_score": 64.0,
-      "turnover_eok": 111.14,
-      "breakout_volume_ratio": 72.1635039226791
     },
     {
       "code": "236200",
@@ -147,6 +157,15 @@
       "breakout_volume_ratio": 368.905027903367
     },
     {
+      "code": "098120",
+      "name": "마이크로컨텍솔",
+      "market": "KOSDAQ",
+      "breakout_date": "20261217",
+      "scan_score": 63.0,
+      "turnover_eok": 35.44,
+      "breakout_volume_ratio": 45.5468921911899
+    },
+    {
       "code": "069510",
       "name": "에스텍",
       "market": "KOSDAQ",
@@ -161,92 +180,92 @@
     {
       "code": "000700",
       "name": "유수홀딩스",
-      "period_return_pct": 56.65,
-      "last_close": 12830.0
+      "period_return_pct": 56.78,
+      "last_close": 12840.0
     },
     {
       "code": "078860",
       "name": "아이오케이이엔엠",
-      "period_return_pct": 51.34,
-      "last_close": 5910.0
-    },
-    {
-      "code": "053580",
-      "name": "웹케시",
-      "period_return_pct": 48.92,
-      "last_close": 9650.0
+      "period_return_pct": 53.39,
+      "last_close": 5990.0
     },
     {
       "code": "273060",
       "name": "와이즈버즈",
-      "period_return_pct": 46.66,
-      "last_close": 8770.0
+      "period_return_pct": 52.01,
+      "last_close": 9090.0
     },
     {
       "code": "196700",
       "name": "웹스",
-      "period_return_pct": 38.87,
-      "last_close": 1622.0
+      "period_return_pct": 51.63,
+      "last_close": 1771.0
+    },
+    {
+      "code": "053580",
+      "name": "웹케시",
+      "period_return_pct": 42.59,
+      "last_close": 9240.0
     },
     {
       "code": "123840",
       "name": "뉴온",
-      "period_return_pct": 38.65,
-      "last_close": 1521.0
-    },
-    {
-      "code": "424960",
-      "name": "스마트레이더시스템",
-      "period_return_pct": 36.22,
-      "last_close": 3855.0
-    },
-    {
-      "code": "294570",
-      "name": "쿠콘",
-      "period_return_pct": 35.28,
-      "last_close": 37000.0
+      "period_return_pct": 42.21,
+      "last_close": 1560.0
     },
     {
       "code": "032620",
       "name": "GC메디아이",
-      "period_return_pct": 34.7,
-      "last_close": 4095.0
-    },
-    {
-      "code": "462860",
-      "name": "더즌",
-      "period_return_pct": 33.41,
-      "last_close": 2975.0
-    },
-    {
-      "code": "059090",
-      "name": "미코",
-      "period_return_pct": 29.23,
-      "last_close": 25200.0
-    },
-    {
-      "code": "122350",
-      "name": "삼기",
-      "period_return_pct": 29.18,
-      "last_close": 2165.0
-    },
-    {
-      "code": "122640",
-      "name": "예스티",
-      "period_return_pct": 28.78,
-      "last_close": 30650.0
-    },
-    {
-      "code": "490470",
-      "name": "세미파이브",
-      "period_return_pct": 27.83,
-      "last_close": 18280.0
+      "period_return_pct": 40.95,
+      "last_close": 4285.0
     },
     {
       "code": "033240",
       "name": "자화전자",
-      "period_return_pct": 27.67,
-      "last_close": 21500.0
+      "period_return_pct": 38.95,
+      "last_close": 23400.0
+    },
+    {
+      "code": "424960",
+      "name": "스마트레이더시스템",
+      "period_return_pct": 37.99,
+      "last_close": 3905.0
+    },
+    {
+      "code": "122640",
+      "name": "예스티",
+      "period_return_pct": 35.29,
+      "last_close": 32200.0
+    },
+    {
+      "code": "046120",
+      "name": "오르비텍",
+      "period_return_pct": 33.8,
+      "last_close": 4770.0
+    },
+    {
+      "code": "122350",
+      "name": "삼기",
+      "period_return_pct": 32.76,
+      "last_close": 2225.0
+    },
+    {
+      "code": "051780",
+      "name": "큐로홀딩스",
+      "period_return_pct": 31.71,
+      "last_close": 2625.0
+    },
+    {
+      "code": "371950",
+      "name": "풍원정밀",
+      "period_return_pct": 30.55,
+      "last_close": 3910.0
+    },
+    {
+      "code": "059090",
+      "name": "미코",
+      "period_return_pct": 30.26,
+      "last_close": 25400.0
     }
   ]
 }
