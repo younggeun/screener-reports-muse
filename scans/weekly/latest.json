@@ -4,18 +4,19 @@
   "end_date": "20261227",
   "scan_dates": [
     "20261221",
-    "20261222"
+    "20261222",
+    "20261223"
   ],
-  "scan_count": 2,
-  "generated_at": "2026-12-22T15:21:57+00:00",
+  "scan_count": 3,
+  "generated_at": "2026-12-23T15:21:52+00:00",
   "new_breakouts": [
     {
       "code": "340450",
       "name": "지씨지놈",
       "market": "KOSDAQ",
       "breakout_date": "20261221",
-      "scan_score": 61.0,
-      "turnover_eok": 918.78,
+      "scan_score": 64.0,
+      "turnover_eok": 561.34,
       "breakout_volume_ratio": 770.267604707739
     },
     {
@@ -35,6 +36,15 @@
       "scan_score": 62.0,
       "turnover_eok": 204.5,
       "breakout_volume_ratio": 229.424965942863
+    },
+    {
+      "code": "001450",
+      "name": "현대해상",
+      "market": "KOSPI",
+      "breakout_date": "20261223",
+      "scan_score": 57.0,
+      "turnover_eok": 166.06,
+      "breakout_volume_ratio": 81.2300339303211
     }
   ],
   "persistent_near": [],
@@ -42,92 +52,92 @@
     {
       "code": "377030",
       "name": "비트맥스",
-      "period_return_pct": 29.98,
-      "last_close": 1214.0
-    },
-    {
-      "code": "070300",
-      "name": "퀀텀레일",
-      "period_return_pct": 29.85,
-      "last_close": 348.0
-    },
-    {
-      "code": "040350",
-      "name": "크레오에스지",
-      "period_return_pct": 29.69,
-      "last_close": 2590.0
-    },
-    {
-      "code": "109740",
-      "name": "디에스케이",
-      "period_return_pct": 29.39,
-      "last_close": 3500.0
-    },
-    {
-      "code": "211270",
-      "name": "AP위성",
-      "period_return_pct": 29.35,
-      "last_close": 13530.0
-    },
-    {
-      "code": "054920",
-      "name": "한컴위드",
-      "period_return_pct": 26.58,
-      "last_close": 8190.0
-    },
-    {
-      "code": "461030",
-      "name": "아이엠비디엑스",
-      "period_return_pct": 18.26,
-      "last_close": 4210.0
-    },
-    {
-      "code": "474170",
-      "name": "루미르",
-      "period_return_pct": 17.54,
-      "last_close": 6700.0
-    },
-    {
-      "code": "950200",
-      "name": "소마젠",
-      "period_return_pct": 16.4,
-      "last_close": 3975.0
-    },
-    {
-      "code": "452430",
-      "name": "사피엔반도체",
-      "period_return_pct": 14.97,
-      "last_close": 33400.0
-    },
-    {
-      "code": "241520",
-      "name": "DSC인베스트먼트",
-      "period_return_pct": 14.53,
-      "last_close": 8120.0
+      "period_return_pct": 68.95,
+      "last_close": 1578.0
     },
     {
       "code": "000910",
       "name": "유니온",
-      "period_return_pct": 13.71,
-      "last_close": 2820.0
+      "period_return_pct": 39.72,
+      "last_close": 3465.0
     },
     {
-      "code": "051780",
-      "name": "큐로홀딩스",
-      "period_return_pct": 12.93,
-      "last_close": 2925.0
+      "code": "070300",
+      "name": "퀀텀레일",
+      "period_return_pct": 37.69,
+      "last_close": 369.0
+    },
+    {
+      "code": "211270",
+      "name": "AP위성",
+      "period_return_pct": 33.17,
+      "last_close": 13930.0
+    },
+    {
+      "code": "229640",
+      "name": "LS에코에너지",
+      "period_return_pct": 28.5,
+      "last_close": 51400.0
+    },
+    {
+      "code": "199480",
+      "name": "뱅크웨어글로벌",
+      "period_return_pct": 28.48,
+      "last_close": 4150.0
+    },
+    {
+      "code": "127120",
+      "name": "제이에스링크",
+      "period_return_pct": 28.01,
+      "last_close": 27650.0
+    },
+    {
+      "code": "950200",
+      "name": "소마젠",
+      "period_return_pct": 22.25,
+      "last_close": 4175.0
+    },
+    {
+      "code": "054920",
+      "name": "한컴위드",
+      "period_return_pct": 20.4,
+      "last_close": 7790.0
+    },
+    {
+      "code": "004560",
+      "name": "현대비앤지스틸",
+      "period_return_pct": 20.23,
+      "last_close": 13310.0
+    },
+    {
+      "code": "001080",
+      "name": "MH머트리얼즈",
+      "period_return_pct": 19.37,
+      "last_close": 6040.0
+    },
+    {
+      "code": "032800",
+      "name": "판타지오",
+      "period_return_pct": 17.59,
+      "last_close": 1671.0
     },
     {
       "code": "251370",
       "name": "와이엠티",
-      "period_return_pct": 12.85,
-      "last_close": 6940.0
+      "period_return_pct": 17.07,
+      "last_close": 7200.0
     },
     {
-      "code": "038290",
-      "name": "마크로젠",
-      "period_return_pct": 11.9,
-      "last_close": 21250.0
+      "code": "012030",
+      "name": "DB",
+      "period_return_pct": 16.94,
+      "last_close": 2520.0
+    },
+    {
+      "code": "285490",
+      "name": "노바텍",
+      "period_return_pct": 16.12,
+      "last_close": 14050.0
     }
   ]
 }
