@@ -82,6 +82,7 @@ tbody tr:last-child td { border-bottom: none; }
 .sig-돌파완료 { background: var(--risk); color: #fff; }
 .sig-단기돌파 { background: var(--cool); color: #fff; }
 .sig-돌파임박 { background: var(--signal-near); color: #fff; }
+.sig-바닥돌파임박 { background: #b45309; color: #fff; }
 .sig-수축중 { background: var(--accent-soft); color: var(--accent); }
 .sig-관망 { background: var(--surface-2); color: var(--dim); }
 .sig-없음 { background: transparent; color: var(--dim); }
@@ -228,10 +229,12 @@ td.ft-drill.sel { background: var(--accent-soft); }
 .sig-돌파완료 { background: #fde8e8; color: #c0392b; }
 .sig-단기돌파 { background: #e3eefc; color: #2168b5; }
 .sig-돌파임박 { background: #fff3d6; color: #b7791f; }
+.sig-바닥돌파임박 { background: #fdeeda; color: #9a5b13; }
 @media (prefers-color-scheme: dark) {
   .sig-돌파완료 { background: #4a2020; color: #ff9a8a; }
   .sig-단기돌파 { background: #16283d; color: #8ab8f5; }
   .sig-돌파임박 { background: #4a3a15; color: #ffd97a; }
+  .sig-바닥돌파임박 { background: #3d2a10; color: #f0b26b; }
 }
 </style>
 </head>
@@ -259,7 +262,7 @@ td.ft-drill.sel { background: var(--accent-soft); }
         <select id="f-signal">
           <option value="">전체</option><option value="돌파완료">돌파완료</option>
           <option value="단기돌파">단기돌파</option>
-          <option value="돌파임박">돌파임박</option><option value="수축중">수축중</option>
+          <option value="돌파임박">돌파임박</option><option value="바닥돌파임박">바닥돌파임박</option><option value="수축중">수축중</option>
           <option value="관망">관망</option>
         </select>
       </div>
@@ -497,6 +500,17 @@ function isShortBreakout(o) {
   return true;
 }
 
+// 바닥돌파임박: VCP Stage 3 이상 + 피벗 거리 -3%~0% + 유동성 하한, 점수·SEPA 조건 없음.
+// 바닥 반등은 SEPA 0이라 점수가 안 나와 돌파임박에서 걸러지는 사각지대용 별도 버킷 (2026-12-24 승인).
+function isBottomNear(o) {
+  if (o.signal === "돌파임박" || o.signal === "돌파완료") return false;
+  if (o.vcp_stage === "" || +o.vcp_stage < 3) return false;
+  if (o.pivot_dist === "" || +o.pivot_dist < -3 || +o.pivot_dist > 0) return false;
+  const floor = o.market === "KOSPI" ? 100 : 30;
+  if (o.average_turnover_20d_eok === "" || +o.average_turnover_20d_eok < floor) return false;
+  return true;
+}
+
 async function load(date) {
   $("loading").style.display = ""; $("tbl").style.display = "none"; $("dist").innerHTML = "";
   const text = await (await fetch(`${BASE}/scans/${date}/results.csv`)).text();
@@ -506,11 +520,12 @@ async function load(date) {
     o.pivot_dist_abs = o.pivot_dist === "" ? 9999 : Math.abs(o.pivot_dist);
     o.signal_orig = o.signal;
     if (isShortBreakout(o)) o.signal = "단기돌파";
+    else if (isBottomNear(o)) o.signal = "바닥돌파임박";
     return o;
   });
   const dist = {};
   all.forEach(o => dist[o.signal] = (dist[o.signal] || 0) + 1);
-  const order = ["돌파완료", "단기돌파", "돌파임박", "수축중", "관망", "없음", "데이터 부족"];
+  const order = ["돌파완료", "단기돌파", "돌파임박", "바닥돌파임박", "수축중", "관망", "없음", "데이터 부족"];
   $("dist").innerHTML = order.filter(s => dist[s]).map(s =>
     `<button class="dist-chip${curSignal === s ? " active" : ""}" data-s="${s}"><span class="sig ${sigClass(s)}">${s}</span><b>${dist[s].toLocaleString()}</b></button>`
   ).join("");
@@ -658,6 +673,7 @@ function whyBullets(o) {
   if (o.signal === "단기돌파") b.push(`<b>단기돌파</b> — 당일 피벗 ${fmt(o.breakout_pivot, 0)}원 신규 돌파 (거래량 ${volGrade(o.breakout_volume_ratio)}${o.breakout_volume_ratio !== "" ? ` ${fmt(o.breakout_volume_ratio, 0)}%` : ""}), SEPA ${o.sepa_score}점으로 장기 추세 미충족`);
   else if (o.signal === "돌파완료") b.push(`<b>돌파완료</b> — 피벗 ${fmt(o.breakout_pivot, 0)}원을 종가로 돌파 확정 (거래량 ${volGrade(o.breakout_volume_ratio)}${o.breakout_volume_ratio !== "" ? ` ${fmt(o.breakout_volume_ratio, 0)}%` : ""})`);
   else if (o.signal === "돌파임박") b.push(`<b>돌파임박</b> — Stage ${o.vcp_stage} 수축 구조, 피벗 대비 ${fmt(o.pivot_dist)}% 위치`);
+  else if (o.signal === "바닥돌파임박") b.push(`<b>바닥돌파임박</b> — Stage ${o.vcp_stage} 수축 구조, 피벗 대비 ${fmt(o.pivot_dist)}% 위치, SEPA ${o.sepa_score}점이라 점수 조건 없이 따로 표시`);
   else if (o.signal === "수축중") b.push(`<b>수축중</b> — Stage ${o.vcp_stage}, 변동성 수축 진행 중`);
   else if (o.signal === "관망") b.push(`관망 — 현재 진입 신호 없음`);
   if (o.vcp_stage === 3) b.push(`VCP <b>Stage 3</b> — 3개 이상 수축 + 전체 압축 구조 완성`);
@@ -723,6 +739,7 @@ function openGuide() {
   <div class="g-def"><b>🔴 돌파완료</b><p>종가가 피벗을 0.5% 넘겨 돌파 확정 + SEPA 4점 이상 + 유동성 하한(20일 평균 거래대금 코스피 100억·코스닥 30억) 통과. 돌파 당일 거래량은 50일 평균 대비 150% 이상이면 STRONG으로 표시돼요.</p></div>
   <div class="g-def"><b>🔵 단기돌파</b><p>당일 새로 피벗을 돌파했고 돌파 거래량이 50일 평균의 150% 이상이지만, SEPA 장기 추세 점수가 4점 미만이라 돌파완료에 못 들어간 종목. 단기 추세로 뛴 자리예요.</p></div>
   <div class="g-def"><b>🟡 돌파임박</b><p>VCP Stage 3 + SEPA 4점 이상 + 종가가 피벗 아래 −7%~0%. "곧 뚫을 것 같은 자리"라는 뜻이에요.</p></div>
+  <div class="g-def"><b>🟠 바닥돌파임박</b><p>VCP Stage 3 이상 + 피벗 아래 −3%~0% + 유동성 하한(20일 평균 거래대금 코스피 100억·코스닥 30억) 통과. 점수·SEPA 조건은 없어요. 바닥 반등은 SEPA가 0이라 점수가 안 나와 돌파임박에서 걸러지는데, 피벗 코앞까지 온 종목만 따로 보여주는 버킷이에요.</p></div>
   <div class="g-def"><b>수축중</b><p>VCP Stage 2 + SEPA 3점 이상. 수축이 진행 중이라는 뜻이에요.</p></div>
   <div class="g-def"><b>관망</b><p>위 조건 어디에도 해당하지 않을 때. 추세는 좋아도 수축이 부족하거나, 추세 자체가 약한 상태일 수 있어요.</p></div>
   <div class="g-def"><b>READY 뱃지</b><p>신호가 아니라 별개 조건이에요. Stage 3 + 마지막 수축 10% 이하 + 피벗 −7%~+1% + SEPA 4점 이상 + 거래량 말라붙음(50일 평균 80% 이하) 또는 ATR 30% 이상 압축. 돌파임박 옆에 붙어 있으면 "자리도 왔고 구조도 완성" — 가장 먼저 볼 종목이에요.</p></div>
