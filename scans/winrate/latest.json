@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-23T15:21:52+00:00",
+  "generated_at": "2026-12-24T15:21:53+00:00",
   "date_range": {
     "first": "20261006",
-    "last": "20261223"
+    "last": "20261224"
   },
-  "total_scans": 56,
+  "total_scans": 57,
   "min_samples": 30,
   "near_to_breakout": {
-    "total": 66,
-    "converted": 9,
-    "rate_pct": 13.64,
+    "total": 68,
+    "converted": 10,
+    "rate_pct": 14.71,
     "window_trading_days": 10,
     "by_stage": {
       "3": {
-        "total": 66,
-        "converted": 9,
-        "rate_pct": 13.64,
+        "total": 68,
+        "converted": 10,
+        "rate_pct": 14.71,
         "insufficient": false
       }
     },
@@ -24,16 +24,66 @@
   "breakout_followthrough": {
     "plus_5d": {
       "window_trading_days": 5,
-      "avg_pct": 0.33,
+      "avg_pct": 0.3,
       "median_pct": -2.59,
-      "win_rate_pct": 42.27,
-      "stop_hit_pct": 31.44,
-      "n_pivot": 194,
-      "excess_avg_pct": 4.43,
-      "excess_median_pct": 0.34,
-      "excess_win_rate_pct": 50.52,
-      "n_excess": 194,
+      "win_rate_pct": 42.21,
+      "stop_hit_pct": 30.65,
+      "n_pivot": 199,
+      "excess_avg_pct": 4.3,
+      "excess_median_pct": 0.26,
+      "excess_win_rate_pct": 50.25,
+      "n_excess": 199,
       "stocks": [
+        {
+          "n": "윈스테크넷",
+          "c": "136540",
+          "d": "20261217",
+          "g": "D",
+          "base": 24300,
+          "r": 11.52,
+          "stop": false,
+          "excess_pct": 12.36
+        },
+        {
+          "n": "라온시큐어",
+          "c": "042510",
+          "d": "20261217",
+          "g": "B",
+          "base": 28000,
+          "r": 0.54,
+          "stop": false,
+          "excess_pct": 1.37
+        },
+        {
+          "n": "케이씨텍",
+          "c": "281820",
+          "d": "20261217",
+          "g": "B",
+          "base": 115600,
+          "r": -1.21,
+          "stop": false,
+          "excess_pct": -3.01
+        },
+        {
+          "n": "한미사이언스",
+          "c": "008930",
+          "d": "20261217",
+          "g": "C",
+          "base": 62900,
+          "r": -4.77,
+          "stop": false,
+          "excess_pct": -6.57
+        },
+        {
+          "n": "미코",
+          "c": "059090",
+          "d": "20261217",
+          "g": "B",
+          "base": 25350,
+          "r": -10.06,
+          "stop": false,
+          "excess_pct": -9.22
+        },
         {
           "n": "비아트론",
           "c": "141000",
@@ -983,73 +1033,63 @@
           "r": -1.99,
           "stop": false,
           "excess_pct": 3.17
-        },
-        {
-          "n": "삼성에스디에스",
-          "c": "018260",
-          "d": "20261110",
-          "g": "B",
-          "base": 231500,
-          "r": -2.81,
-          "stop": false,
-          "excess_pct": 2.36
-        },
-        {
-          "n": "롯데렌탈",
-          "c": "089860",
-          "d": "20261106",
-          "g": "B",
-          "base": 58500,
-          "r": -0.17,
-          "stop": false,
-          "excess_pct": -4.73
-        },
-        {
-          "n": "메리츠금융지주",
-          "c": "138040",
-          "d": "20261105",
-          "g": "B",
-          "base": 135000,
-          "r": -16.89,
-          "stop": true,
-          "excess_pct": -16.13
-        },
-        {
-          "n": "인바디",
-          "c": "041830",
-          "d": "20261105",
-          "g": "B",
-          "base": 55800,
-          "r": -29.57,
-          "stop": true,
-          "excess_pct": -32.24
-        },
-        {
-          "n": "삼성E&A",
-          "c": "028050",
-          "d": "20261104",
-          "g": "B",
-          "base": 66900,
-          "r": -1.05,
-          "stop": true,
-          "excess_pct": 4.38
         }
       ],
-      "n": 194,
+      "n": 199,
       "insufficient": false
     },
     "plus_10d": {
       "window_trading_days": 10,
-      "avg_pct": -1.8,
-      "median_pct": -4.69,
-      "win_rate_pct": 39.08,
-      "stop_hit_pct": 50.57,
-      "n_pivot": 174,
-      "excess_avg_pct": 3.69,
-      "excess_median_pct": 1.14,
-      "excess_win_rate_pct": 53.45,
-      "n_excess": 174,
+      "avg_pct": -1.26,
+      "median_pct": -4.54,
+      "win_rate_pct": 39.89,
+      "stop_hit_pct": 50.0,
+      "n_pivot": 178,
+      "excess_avg_pct": 4.11,
+      "excess_median_pct": 1.24,
+      "excess_win_rate_pct": 53.93,
+      "n_excess": 178,
       "stocks": [
+        {
+          "n": "안랩",
+          "c": "053800",
+          "d": "20261210",
+          "g": "B",
+          "base": 213500,
+          "r": 67.21,
+          "stop": false,
+          "excess_pct": 66.74
+        },
+        {
+          "n": "아이티센엔텍",
+          "c": "010280",
+          "d": "20261210",
+          "g": "C",
+          "base": 6540,
+          "r": 16.06,
+          "stop": false,
+          "excess_pct": 15.58
+        },
+        {
+          "n": "삼성에스디에스",
+          "c": "018260",
+          "d": "20261210",
+          "g": "C",
+          "base": 266500,
+          "r": 14.63,
+          "stop": false,
+          "excess_pct": 16.59
+        },
+        {
+          "n": "JW신약",
+          "c": "067290",
+          "d": "20261210",
+          "g": "B",
+          "base": 2455,
+          "r": -9.57,
+          "stop": true,
+          "excess_pct": -10.04
+        },
         {
           "n": "파이오링크",
           "c": "170790",
@@ -2009,63 +2049,63 @@
           "r": -3.28,
           "stop": false,
           "excess_pct": 6.97
-        },
-        {
-          "n": "타이거일렉",
-          "c": "219130",
-          "d": "20261027",
-          "g": "B",
-          "base": 96500,
-          "r": -6.63,
-          "stop": true,
-          "excess_pct": 3.61
-        },
-        {
-          "n": "엑시콘",
-          "c": "092870",
-          "d": "20261027",
-          "g": "B",
-          "base": 58000,
-          "r": -10.52,
-          "stop": true,
-          "excess_pct": -0.27
-        },
-        {
-          "n": "뉴파워프라즈마",
-          "c": "144960",
-          "d": "20261027",
-          "g": "B",
-          "base": 14940,
-          "r": -20.08,
-          "stop": true,
-          "excess_pct": -9.83
-        },
-        {
-          "n": "코세스",
-          "c": "089890",
-          "d": "20261023",
-          "g": "C",
-          "base": 38550,
-          "r": -35.15,
-          "stop": true,
-          "excess_pct": -20.86
         }
       ],
-      "n": 174,
+      "n": 178,
       "insufficient": false
     },
     "plus_20d": {
       "window_trading_days": 20,
-      "avg_pct": -6.54,
+      "avg_pct": -6.51,
       "median_pct": -9.16,
-      "win_rate_pct": 30.08,
-      "stop_hit_pct": 67.67,
-      "n_pivot": 133,
-      "excess_avg_pct": 4.95,
-      "excess_median_pct": 0.02,
-      "excess_win_rate_pct": 50.38,
-      "n_excess": 133,
+      "win_rate_pct": 29.93,
+      "stop_hit_pct": 67.15,
+      "n_pivot": 137,
+      "excess_avg_pct": 4.29,
+      "excess_median_pct": -0.19,
+      "excess_win_rate_pct": 49.64,
+      "n_excess": 137,
       "stocks": [
+        {
+          "n": "에스텍",
+          "c": "069510",
+          "d": "20261126",
+          "g": "C",
+          "base": 24400,
+          "r": 12.91,
+          "stop": false,
+          "excess_pct": 0.48
+        },
+        {
+          "n": "글로벌텍스프리",
+          "c": "204620",
+          "d": "20261126",
+          "g": "B",
+          "base": 6530,
+          "r": -4.44,
+          "stop": false,
+          "excess_pct": -16.87
+        },
+        {
+          "n": "한국화장품제조",
+          "c": "003350",
+          "d": "20261126",
+          "g": "B",
+          "base": 14720,
+          "r": -13.99,
+          "stop": true,
+          "excess_pct": -25.36
+        },
+        {
+          "n": "삼양식품",
+          "c": "003230",
+          "d": "20261126",
+          "g": "C",
+          "base": 1316000,
+          "r": -17.1,
+          "stop": true,
+          "excess_pct": -28.46
+        },
         {
           "n": "안랩",
           "c": "053800",
@@ -3025,49 +3065,9 @@
           "r": 2.06,
           "stop": false,
           "excess_pct": 24.34
-        },
-        {
-          "n": "라온시큐어",
-          "c": "042510",
-          "d": "20261006",
-          "g": "D",
-          "base": 14870,
-          "r": 1.95,
-          "stop": false,
-          "excess_pct": 24.23
-        },
-        {
-          "n": "아스플로",
-          "c": "159010",
-          "d": "20261006",
-          "g": "C",
-          "base": 29400,
-          "r": -0.51,
-          "stop": false,
-          "excess_pct": 21.77
-        },
-        {
-          "n": "뉴파워프라즈마",
-          "c": "144960",
-          "d": "20261006",
-          "g": "B",
-          "base": 13800,
-          "r": -1.09,
-          "stop": true,
-          "excess_pct": 21.19
-        },
-        {
-          "n": "디아이",
-          "c": "003160",
-          "d": "20261006",
-          "g": "C",
-          "base": 35500,
-          "r": -1.69,
-          "stop": false,
-          "excess_pct": 16.43
         }
       ],
-      "n": 133,
+      "n": 137,
       "insufficient": false
     }
   },
@@ -3088,9 +3088,25 @@
       "insufficient": true
     },
     "B": {
-      "win_rate_pct": 33.33,
-      "avg_pct": -4.26,
+      "win_rate_pct": 33.77,
+      "avg_pct": -3.4,
       "stocks": [
+        {
+          "n": "안랩",
+          "c": "053800",
+          "d": "20261210",
+          "base": 213500,
+          "r": 67.21,
+          "stop": false
+        },
+        {
+          "n": "JW신약",
+          "c": "067290",
+          "d": "20261210",
+          "base": 2455,
+          "r": -9.57,
+          "stop": true
+        },
         {
           "n": "슈프리마",
           "c": "236200",
@@ -3692,13 +3708,29 @@
           "stop": true
         }
       ],
-      "n": 75,
+      "n": 77,
       "insufficient": false
     },
     "C": {
-      "win_rate_pct": 42.22,
-      "avg_pct": -0.7,
+      "win_rate_pct": 43.48,
+      "avg_pct": -0.35,
       "stocks": [
+        {
+          "n": "아이티센엔텍",
+          "c": "010280",
+          "d": "20261210",
+          "base": 6540,
+          "r": 16.06,
+          "stop": false
+        },
+        {
+          "n": "삼성에스디에스",
+          "c": "018260",
+          "d": "20261210",
+          "base": 266500,
+          "r": 14.63,
+          "stop": false
+        },
         {
           "n": "파이오링크",
           "c": "170790",
@@ -4420,7 +4452,7 @@
           "stop": true
         }
       ],
-      "n": 90,
+      "n": 92,
       "insufficient": false
     }
   },
@@ -4433,7 +4465,7 @@
     "versions": [
       "v3"
     ],
-    "n_samples": 208,
+    "n_samples": 212,
     "n_excluded_windows": 0,
     "min_samples": 30,
     "note": "완료된 표본만 집계합니다. 대기 중인 표본은 손실로 처리하지 않습니다.",
@@ -7916,7 +7948,10 @@
             "r": -5.62,
             "stop": false
           },
-          "20": null
+          "20": {
+            "r": -17.1,
+            "stop": true
+          }
         }
       },
       {
@@ -7939,7 +7974,10 @@
             "r": -6.25,
             "stop": false
           },
-          "20": null
+          "20": {
+            "r": -13.99,
+            "stop": true
+          }
         }
       },
       {
@@ -7962,7 +8000,10 @@
             "r": 7.17,
             "stop": false
           },
-          "20": null
+          "20": {
+            "r": 12.91,
+            "stop": false
+          }
         }
       },
       {
@@ -7985,7 +8026,10 @@
             "r": -1.07,
             "stop": false
           },
-          "20": null
+          "20": {
+            "r": -4.44,
+            "stop": false
+          }
         }
       },
       {
@@ -8855,7 +8899,10 @@
             "r": 21.87,
             "stop": false
           },
-          "10": null,
+          "10": {
+            "r": 16.06,
+            "stop": false
+          },
           "20": null
         }
       },
@@ -8875,7 +8922,10 @@
             "r": 9.57,
             "stop": false
           },
-          "10": null,
+          "10": {
+            "r": 14.63,
+            "stop": false
+          },
           "20": null
         }
       },
@@ -8895,7 +8945,10 @@
             "r": 46.84,
             "stop": false
           },
-          "10": null,
+          "10": {
+            "r": 67.21,
+            "stop": false
+          },
           "20": null
         }
       },
@@ -8915,7 +8968,10 @@
             "r": -7.54,
             "stop": false
           },
-          "10": null,
+          "10": {
+            "r": -9.57,
+            "stop": true
+          },
           "20": null
         }
       },
@@ -9251,7 +9307,10 @@
         "mk": "2026-12",
         "ml": "2026년 12월",
         "w": {
-          "5": null,
+          "5": {
+            "r": -4.77,
+            "stop": false
+          },
           "10": null,
           "20": null
         }
@@ -9268,7 +9327,10 @@
         "mk": "2026-12",
         "ml": "2026년 12월",
         "w": {
-          "5": null,
+          "5": {
+            "r": 0.54,
+            "stop": false
+          },
           "10": null,
           "20": null
         }
@@ -9285,7 +9347,10 @@
         "mk": "2026-12",
         "ml": "2026년 12월",
         "w": {
-          "5": null,
+          "5": {
+            "r": -10.06,
+            "stop": false
+          },
           "10": null,
           "20": null
         }
@@ -9302,7 +9367,10 @@
         "mk": "2026-12",
         "ml": "2026년 12월",
         "w": {
-          "5": null,
+          "5": {
+            "r": 11.52,
+            "stop": false
+          },
           "10": null,
           "20": null
         }
@@ -9319,7 +9387,10 @@
         "mk": "2026-12",
         "ml": "2026년 12월",
         "w": {
-          "5": null,
+          "5": {
+            "r": -1.21,
+            "stop": false
+          },
           "10": null,
           "20": null
         }
@@ -9476,6 +9547,74 @@
           "10": null,
           "20": null
         }
+      },
+      {
+        "d": "20261224",
+        "c": "064400",
+        "n": "LG씨엔에스",
+        "g": "B",
+        "s": 67.0,
+        "v": "v3",
+        "wk": "2026W52",
+        "wl": "12/21~12/27",
+        "mk": "2026-12",
+        "ml": "2026년 12월",
+        "w": {
+          "5": null,
+          "10": null,
+          "20": null
+        }
+      },
+      {
+        "d": "20261224",
+        "c": "073490",
+        "n": "LIG아큐버",
+        "g": "C",
+        "s": 60.0,
+        "v": "v3",
+        "wk": "2026W52",
+        "wl": "12/21~12/27",
+        "mk": "2026-12",
+        "ml": "2026년 12월",
+        "w": {
+          "5": null,
+          "10": null,
+          "20": null
+        }
+      },
+      {
+        "d": "20261224",
+        "c": "181710",
+        "n": "NHN",
+        "g": "B",
+        "s": 70.0,
+        "v": "v3",
+        "wk": "2026W52",
+        "wl": "12/21~12/27",
+        "mk": "2026-12",
+        "ml": "2026년 12월",
+        "w": {
+          "5": null,
+          "10": null,
+          "20": null
+        }
+      },
+      {
+        "d": "20261224",
+        "c": "212560",
+        "n": "네오오토",
+        "g": "B",
+        "s": 69.0,
+        "v": "v3",
+        "wk": "2026W52",
+        "wl": "12/21~12/27",
+        "mk": "2026-12",
+        "ml": "2026년 12월",
+        "w": {
+          "5": null,
+          "10": null,
+          "20": null
+        }
       }
     ]
   },
@@ -9508,9 +9647,9 @@
         "insufficient": true
       },
       "B|상|멈": {
-        "n": 8,
-        "win_rate_pct": 37.5,
-        "avg_pct": -1.19,
+        "n": 9,
+        "win_rate_pct": 33.33,
+        "avg_pct": -2.18,
         "insufficient": true
       },
       "B|상|중간": {
@@ -9550,9 +9689,9 @@
         "insufficient": true
       },
       "B|하|중간": {
-        "n": 12,
-        "win_rate_pct": 16.67,
-        "avg_pct": -7.65,
+        "n": 14,
+        "win_rate_pct": 21.43,
+        "avg_pct": -6.6,
         "insufficient": false
       },
       "CD|상|근접": {
@@ -9562,9 +9701,9 @@
         "insufficient": true
       },
       "CD|상|멈": {
-        "n": 30,
-        "win_rate_pct": 60.0,
-        "avg_pct": 9.12,
+        "n": 31,
+        "win_rate_pct": 61.29,
+        "avg_pct": 9.2,
         "insufficient": false
       },
       "CD|상|중간": {
@@ -9604,71 +9743,81 @@
         "insufficient": false
       },
       "CD|하|중간": {
-        "n": 18,
-        "win_rate_pct": 11.11,
-        "avg_pct": -9.22,
+        "n": 19,
+        "win_rate_pct": 10.53,
+        "avg_pct": -8.98,
         "insufficient": false
       }
     }
   },
   "latest_breakouts": {
-    "date": "20261223",
+    "date": "20261224",
     "stocks": [
       {
-        "n": "지씨지놈",
-        "c": "340450",
+        "n": "NHN",
+        "c": "181710",
+        "g": "B",
+        "gb": "B",
+        "vol": "하",
+        "piv": "근접",
+        "score": 70.0,
+        "pivot_dist": 1.85185185185185
+      },
+      {
+        "n": "네오오토",
+        "c": "212560",
+        "g": "B",
+        "gb": "B",
+        "vol": "상",
+        "piv": "중간",
+        "score": 69.0,
+        "pivot_dist": 3.96975425330813
+      },
+      {
+        "n": "LG씨엔에스",
+        "c": "064400",
+        "g": "B",
+        "gb": "B",
+        "vol": "중",
+        "piv": "근접",
+        "score": 67.0,
+        "pivot_dist": 1.6504854368932
+      },
+      {
+        "n": "LIG아큐버",
+        "c": "073490",
         "g": "C",
         "gb": "CD",
         "vol": "상",
         "piv": "중간",
-        "score": 64.0,
-        "pivot_dist": 6.07692307692308
-      },
-      {
-        "n": "현대해상",
-        "c": "001450",
-        "g": "C",
-        "gb": "CD",
-        "vol": "하",
-        "piv": "근접",
-        "score": 57.0,
-        "pivot_dist": 1.09769484083425
-      },
-      {
-        "n": "삼기",
-        "c": "122350",
-        "g": "C",
-        "gb": "CD",
-        "vol": "상",
-        "piv": "멈",
-        "score": 56.0,
-        "pivot_dist": 33.0998248686515
+        "score": 60.0,
+        "pivot_dist": 7.25229826353422
       },
       {
         "n": "비아트론",
         "c": "141000",
-        "g": "D",
+        "g": "C",
         "gb": "CD",
         "vol": "하",
-        "piv": "멈",
-        "score": 49.0,
-        "pivot_dist": 13.6521136521137
+        "piv": "중간",
+        "score": 57.0,
+        "pivot_dist": 3.81150381150381
       }
     ]
   },
   "lifecycle": {
     "ready": {
-      "n_episodes": 75,
+      "n_episodes": 79,
       "n_converted": 5,
-      "conversion_rate_pct": 6.67,
+      "conversion_rate_pct": 6.33,
       "conversion_window_days": 10,
       "insufficient": false,
       "entry_comparison": {
         "plus_5d": {
           "ready": {
-            "n": 64,
-            "avg_pct": -2.94,
-            "win_rate_pct": 35.94,
+            "n": 65,
+            "avg_pct": -2.89,
+            "win_rate_pct": 35.38,
             "insufficient": false
           },
           "breakout": {
@@ -9680,9 +9829,9 @@
         },
         "plus_10d": {
           "ready": {
-            "n": 57,
-            "avg_pct": -5.43,
-            "win_rate_pct": 31.58,
+            "n": 58,
+            "avg_pct": -5.25,
+            "win_rate_pct": 32.76,
             "insufficient": false
           },
           "breakout": {
@@ -9694,9 +9843,9 @@
         },
         "plus_20d": {
           "ready": {
-            "n": 49,
-            "avg_pct": -6.05,
-            "win_rate_pct": 36.73,
+            "n": 50,
+            "avg_pct": -5.76,
+            "win_rate_pct": 38.0,
             "insufficient": false
           },
           "breakout": {
@@ -9709,22 +9858,22 @@
       }
     },
     "trend": {
-      "n_episodes": 207,
-      "n_winners_5d": 82,
-      "sustain_10d_pct": 69.86,
-      "sustain_10d_n": 73,
-      "sustain_20d_pct": 50.0,
-      "sustain_20d_n": 52,
-      "avg_peak_day": 6.92,
+      "n_episodes": 208,
+      "n_winners_5d": 84,
+      "sustain_10d_pct": 71.05,
+      "sustain_10d_n": 76,
+      "sustain_20d_pct": 49.09,
+      "sustain_20d_n": 55,
+      "avg_peak_day": 7.11,
       "insufficient": false
     },
     "flow": {
-      "ready_n": 75,
+      "ready_n": 79,
       "converted_n": 5,
       "sustain_n": 2,
       "sustain_base": 2,
       "sustain_pct": 100.0
     }
   },
-  "sample_note": "Forward test on 56 scans (20261006~20261223). Each breakout episode's first signal date is one sample (a stock staying above its pivot across consecutive scans counts once; a later re-breakout after dropping out is a new sample); returns use later scans' close prices on a trading-day basis. Metrics with n<30 are marked insufficient."
+  "sample_note": "Forward test on 57 scans (20261006~20261224). Each breakout episode's first signal date is one sample (a stock staying above its pivot across consecutive scans counts once; a later re-breakout after dropping out is a new sample); returns use later scans' close prices on a trading-day basis. Metrics with n<30 are marked insufficient."
 }
