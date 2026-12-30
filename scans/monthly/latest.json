@@ -22,11 +22,21 @@
     "20261223",
     "20261224",
     "20261228",
-    "20261229"
+    "20261229",
+    "20261230"
   ],
-  "scan_count": 20,
-  "generated_at": "2026-12-29T15:22:09+00:00",
+  "scan_count": 21,
+  "generated_at": "2026-12-30T15:22:10+00:00",
   "new_breakouts": [
+    {
+      "code": "263860",
+      "name": "지니언스",
+      "market": "KOSDAQ",
+      "breakout_date": "20261230",
+      "scan_score": 55.0,
+      "turnover_eok": 5112.7851025,
+      "breakout_volume_ratio": 204.640929559079
+    },
     {
       "code": "053800",
       "name": "안랩",
@@ -37,22 +47,13 @@
       "breakout_volume_ratio": 171.913603590308
     },
     {
-      "code": "060720",
-      "name": "KH바텍",
-      "market": "KOSDAQ",
-      "breakout_date": "20261228",
-      "scan_score": 59.0,
-      "turnover_eok": 2595.98,
-      "breakout_volume_ratio": 733.319637559581
-    },
-    {
       "code": "064400",
       "name": "LG씨엔에스",
       "market": "KOSPI",
-      "breakout_date": "20261224",
+      "breakout_date": "20261230",
       "scan_score": 65.0,
-      "turnover_eok": 2232.4,
-      "breakout_volume_ratio": 180.853002679422
+      "turnover_eok": 2120.592843,
+      "breakout_volume_ratio": 124.680060901134
     },
     {
       "code": "003490",
@@ -71,6 +72,24 @@
       "scan_score": 57.0,
       "turnover_eok": 1715.08,
       "breakout_volume_ratio": 547.939710339807
+    },
+    {
+      "code": "054920",
+      "name": "한컴위드",
+      "market": "KOSDAQ",
+      "breakout_date": "20261230",
+      "scan_score": 55.0,
+      "turnover_eok": 1704.2465453,
+      "breakout_volume_ratio": 437.392317170967
+    },
+    {
+      "code": "068270",
+      "name": "셀트리온",
+      "market": "KOSPI",
+      "breakout_date": "20261230",
+      "scan_score": 62.0,
+      "turnover_eok": 1670.9767975,
+      "breakout_volume_ratio": 131.615391793721
     },
     {
       "code": "437730",
@@ -107,6 +126,15 @@
       "scan_score": 70.0,
       "turnover_eok": 670.27,
       "breakout_volume_ratio": 81.2818418330703
+    },
+    {
+      "code": "060720",
+      "name": "KH바텍",
+      "market": "KOSDAQ",
+      "breakout_date": "20261228",
+      "scan_score": 57.0,
+      "turnover_eok": 606.502994,
+      "breakout_volume_ratio": 733.319637559581
     },
     {
       "code": "036540",
@@ -154,6 +182,15 @@
       "breakout_volume_ratio": 883.005701879846
     },
     {
+      "code": "468530",
+      "name": "프로티나",
+      "market": "KOSDAQ",
+      "breakout_date": "20261230",
+      "scan_score": 57.0,
+      "turnover_eok": 306.9443305,
+      "breakout_volume_ratio": 91.876220145379
+    },
+    {
       "code": "281820",
       "name": "케이씨텍",
       "market": "KOSPI",
@@ -168,8 +205,35 @@
       "market": "KOSPI",
       "breakout_date": "20261229",
       "scan_score": 58.0,
-      "turnover_eok": 288.58,
+      "turnover_eok": 292.6984365,
       "breakout_volume_ratio": 94.4758425681107
+    },
+    {
+      "code": "121600",
+      "name": "나노신소재",
+      "market": "KOSDAQ",
+      "breakout_date": "20261228",
+      "scan_score": 63.0,
+      "turnover_eok": 292.557935,
+      "breakout_volume_ratio": 202.056851756753
+    },
+    {
+      "code": "181710",
+      "name": "NHN",
+      "market": "KOSPI",
+      "breakout_date": "20261229",
+      "scan_score": 63.0,
+      "turnover_eok": 279.1097055,
+      "breakout_volume_ratio": 53.0260752294773
+    },
+    {
+      "code": "067920",
+      "name": "이글루",
+      "market": "KOSDAQ",
+      "breakout_date": "20261228",
+      "scan_score": 50.0,
+      "turnover_eok": 255.4091062,
+      "breakout_volume_ratio": 372.651066862929
     },
     {
       "code": "011200",
@@ -244,15 +308,6 @@
       "breakout_volume_ratio": 115.782325842666
     },
     {
-      "code": "261780",
-      "name": "아리바이오랩",
-      "market": "KOSDAQ",
-      "breakout_date": "20261221",
-      "scan_score": 62.0,
-      "turnover_eok": 204.5,
-      "breakout_volume_ratio": 229.424965942863
-    },
-    {
       "code": "192820",
       "name": "코스맥스",
       "market": "KOSPI",
@@ -269,24 +324,6 @@
       "scan_score": 69.0,
       "turnover_eok": 200.67,
       "breakout_volume_ratio": 746.715350092046
-    },
-    {
-      "code": "067920",
-      "name": "이글루",
-      "market": "KOSDAQ",
-      "breakout_date": "20261228",
-      "scan_score": 50.0,
-      "turnover_eok": 195.2,
-      "breakout_volume_ratio": 372.651066862929
-    },
-    {
-      "code": "121600",
-      "name": "나노신소재",
-      "market": "KOSDAQ",
-      "breakout_date": "20261228",
-      "scan_score": 62.0,
-      "turnover_eok": 171.25,
-      "breakout_volume_ratio": 202.056851756753
     },
     {
       "code": "028670",
@@ -343,15 +380,6 @@
       "breakout_volume_ratio": 115.333107255311
     },
     {
-      "code": "181710",
-      "name": "NHN",
-      "market": "KOSPI",
-      "breakout_date": "20261229",
-      "scan_score": 70.0,
-      "turnover_eok": 118.12,
-      "breakout_volume_ratio": 53.0260752294773
-    },
-    {
       "code": "170790",
       "name": "파이오링크",
       "market": "KOSDAQ",
@@ -368,6 +396,15 @@
       "scan_score": 62.0,
       "turnover_eok": 109.45,
       "breakout_volume_ratio": 178.590156687126
+    },
+    {
+      "code": "261780",
+      "name": "아리바이오랩",
+      "market": "KOSDAQ",
+      "breakout_date": "20261229",
+      "scan_score": 60.0,
+      "turnover_eok": 102.03728063,
+      "breakout_volume_ratio": 70.0458643173839
     },
     {
       "code": "141000",
@@ -388,13 +425,13 @@
       "breakout_volume_ratio": 1755.70626445157
     },
     {
-      "code": "236200",
-      "name": "슈프리마",
+      "code": "290270",
+      "name": "휴네시온",
       "market": "KOSDAQ",
-      "breakout_date": "20261214",
-      "scan_score": 72.0,
-      "turnover_eok": 85.78,
-      "breakout_volume_ratio": 265.120966906399
+      "breakout_date": "20261228",
+      "scan_score": 50.0,
+      "turnover_eok": 89.71633895,
+      "breakout_volume_ratio": 301.230237072111
     },
     {
       "code": "122350",
@@ -413,6 +450,15 @@
       "scan_score": 52.0,
       "turnover_eok": 83.95,
       "breakout_volume_ratio": 269.65121349569
+    },
+    {
+      "code": "236200",
+      "name": "슈프리마",
+      "market": "KOSDAQ",
+      "breakout_date": "20261230",
+      "scan_score": 63.0,
+      "turnover_eok": 77.173906,
+      "breakout_volume_ratio": 183.326217349312
     },
     {
       "code": "212560",
@@ -447,107 +493,107 @@
       "code": "003230",
       "name": "삼양식품",
       "days": 5,
-      "scan_score": 37.0,
-      "pivot_dist": -16.9024571854058
+      "scan_score": 31.0,
+      "pivot_dist": -17.2002978406552
     },
     {
       "code": "069510",
       "name": "에스텍",
       "days": 3,
-      "scan_score": 58.0,
-      "pivot_dist": -9.33333333333333
+      "scan_score": 60.0,
+      "pivot_dist": -5.83333333333333
     }
   ],
   "top_movers": [
     {
       "code": "950200",
       "name": "소마젠",
-      "period_return_pct": 159.85,
-      "last_close": 6730.0
-    },
-    {
-      "code": "078860",
-      "name": "아이오케이이엔엠",
-      "period_return_pct": 140.96,
-      "last_close": 7000.0
-    },
-    {
-      "code": "273060",
-      "name": "와이즈버즈",
-      "period_return_pct": 135.76,
-      "last_close": 10220.0
-    },
-    {
-      "code": "038290",
-      "name": "마크로젠",
-      "period_return_pct": 132.42,
-      "last_close": 27100.0
-    },
-    {
-      "code": "290270",
-      "name": "휴네시온",
-      "period_return_pct": 129.76,
-      "last_close": 5790.0
-    },
-    {
-      "code": "460470",
-      "name": "아이빔테크놀로지",
-      "period_return_pct": 127.33,
-      "last_close": 3835.0
+      "period_return_pct": 237.45,
+      "last_close": 8740.0
     },
     {
       "code": "123840",
       "name": "뉴온",
-      "period_return_pct": 123.17,
-      "last_close": 2745.0
+      "period_return_pct": 189.84,
+      "last_close": 3565.0
     },
     {
-      "code": "494120",
-      "name": "큐리오시스",
-      "period_return_pct": 115.32,
-      "last_close": 29800.0
+      "code": "078860",
+      "name": "아이오케이이엔엠",
+      "period_return_pct": 156.8,
+      "last_close": 7460.0
     },
     {
-      "code": "170790",
-      "name": "파이오링크",
-      "period_return_pct": 109.78,
-      "last_close": 27250.0
-    },
-    {
-      "code": "053800",
-      "name": "안랩",
-      "period_return_pct": 107.26,
-      "last_close": 379500.0
-    },
-    {
-      "code": "067920",
-      "name": "이글루",
-      "period_return_pct": 100.0,
-      "last_close": 15400.0
+      "code": "290270",
+      "name": "휴네시온",
+      "period_return_pct": 153.97,
+      "last_close": 6400.0
     },
     {
       "code": "086040",
       "name": "바이오톡스텍",
-      "period_return_pct": 100.0,
-      "last_close": 4780.0
+      "period_return_pct": 151.05,
+      "last_close": 6000.0
     },
     {
-      "code": "196700",
-      "name": "웹스",
-      "period_return_pct": 95.14,
-      "last_close": 2170.0
+      "code": "273060",
+      "name": "와이즈버즈",
+      "period_return_pct": 144.06,
+      "last_close": 10580.0
+    },
+    {
+      "code": "038290",
+      "name": "마크로젠",
+      "period_return_pct": 132.85,
+      "last_close": 27150.0
+    },
+    {
+      "code": "494120",
+      "name": "큐리오시스",
+      "period_return_pct": 123.99,
+      "last_close": 31000.0
     },
     {
       "code": "476040",
       "name": "오가노이드사이언스",
-      "period_return_pct": 94.68,
-      "last_close": 11720.0
+      "period_return_pct": 113.62,
+      "last_close": 12860.0
     },
     {
-      "code": "000700",
-      "name": "유수홀딩스",
-      "period_return_pct": 91.94,
-      "last_close": 12860.0
+      "code": "460470",
+      "name": "아이빔테크놀로지",
+      "period_return_pct": 113.1,
+      "last_close": 3595.0
+    },
+    {
+      "code": "389030",
+      "name": "지니너스",
+      "period_return_pct": 111.45,
+      "last_close": 3250.0
+    },
+    {
+      "code": "053800",
+      "name": "안랩",
+      "period_return_pct": 109.18,
+      "last_close": 383000.0
+    },
+    {
+      "code": "067920",
+      "name": "이글루",
+      "period_return_pct": 102.6,
+      "last_close": 15600.0
+    },
+    {
+      "code": "263860",
+      "name": "지니언스",
+      "period_return_pct": 98.3,
+      "last_close": 93100.0
+    },
+    {
+      "code": "170790",
+      "name": "파이오링크",
+      "period_return_pct": 96.69,
+      "last_close": 25550.0
     }
   ]
 }
